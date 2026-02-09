@@ -1,0 +1,57 @@
+export const siteData = {
+    brand: {
+        name: "Resilient Fitness",
+        tagline: "Defy Your Limits",
+        address: "Resilient Fitness, Colonel's Enclave, Colonels Enclave, Roorkee, Talhedi, Uttarakhand 247666",
+    },
+    images: {
+        hero: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1920&q=80",
+        heroMobile: "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=800&q=80",
+        about: "https://images.unsplash.com/photo-1605296867304-46d5465a13f1?w=1200&q=80",
+        gallery: [
+            "https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=800&q=80",
+            "https://images.unsplash.com/photo-1558611848-73f7eb4001a1?w=800&q=80",
+            "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=800&q=80",
+            "https://images.unsplash.com/photo-1593079831268-3381b0db4a77?w=800&q=80",
+            "https://images.unsplash.com/photo-1549060279-7e168fcee0c2?w=800&q=80",
+            "https://images.unsplash.com/photo-1571388208497-71bedc66e932?w=800&q=80",
+        ],
+        trainers: [
+            "https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=600&q=80",
+            "https://images.unsplash.com/photo-1594381898411-846e7d193883?w=600&q=80",
+            "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600&q=80",
+        ],
+        programs: {
+            strength: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80",
+            cardio: "https://images.unsplash.com/photo-1538805060514-97d9cc17730c?w=800&q=80",
+            yoga: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800&q=80",
+            crossfit: "https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?w=800&q=80",
+            boxing: "https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?w=800&q=80",
+            zumba: "https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?w=800&q=80",
+            pilates: "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=800&q=80",
+            hiit: "https://images.unsplash.com/photo-1517963879433-6ad2b056d712?w=800&q=80",
+            mma: "https://images.unsplash.com/photo-1595078475328-1ab05d0a6a0e?w=800&q=80",
+        },
+    },
+    programs: [
+        { id: 1, title: "Strength Training", subtitle: "Build Raw Power", image: "strength" },
+        { id: 2, title: "Cardio Rush", subtitle: "Burn & Endure", image: "cardio" },
+        { id: 3, title: "Yoga Flow", subtitle: "Balance & Flexibility", image: "yoga" },
+        { id: 4, title: "CrossFit", subtitle: "Functional Fitness", image: "crossfit" },
+        { id: 5, title: "Boxing", subtitle: "Strike & Move", image: "boxing" },
+        { id: 6, title: "Zumba Dance", subtitle: "Feel The Beat", image: "zumba" },
+        { id: 7, title: "Elite Pilates", subtitle: "Core Strength", image: "pilates" },
+        { id: 8, title: "HIIT Intensity", subtitle: "Maximum Burn", image: "hiit" },
+        { id: 9, title: "MMA Striking", subtitle: "Elite Combat", image: "mma" },
+    ],
+    trainers: [
+        { id: 1, name: "Arjun Kapoor", specialty: "Strength & Conditioning", image: 0 },
+        { id: 2, name: "Priya Sharma", specialty: "Yoga & Mobility", image: 1 },
+        { id: 3, name: "Vikram Singh", specialty: "CrossFit & HIIT", image: 2 },
+    ],
+    membership: [
+        { id: 1, tier: "Starter", price: "₹1,499", period: "/month", features: ["Gym Access", "Locker Room", "1 Free Session"] },
+        { id: 2, tier: "Pro", price: "₹2,999", period: "/month", features: ["All Starter Benefits", "Group Classes", "Diet Plan"], popular: true },
+        { id: 3, tier: "Elite", price: "₹4,999", period: "/month", features: ["All Pro Benefits", "Personal Trainer", "Sauna Access"] },
+    ],
+};
